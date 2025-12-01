@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " y ",
+    " x ",
+    " x "
+  ],
+  "key": {
+    "x": {
+      "tag": "forge:glass_panes"
+    },
+    "y": {
+      "tag": "minecraft:wooden_buttons"
+    }
+  },
+  "result": {
+    "item": "medicine:drug_bottle_min"
+  }
+}

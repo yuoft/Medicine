@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "medicine:item/max_drug0",
+    "layer1": "medicine:item/max_drug1"
+  }
+}
